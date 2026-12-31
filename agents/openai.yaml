@@ -1,0 +1,4 @@
+interface:
+  display_name: "繁中及英文 PDF OCR"
+  short_description: "Turn Chinese scans into searchable PDFs with Unicode text"
+  default_prompt: "Use $chinese-pdf-ocr to make this scanned Chinese and English PDF searchable and verify its copied text."

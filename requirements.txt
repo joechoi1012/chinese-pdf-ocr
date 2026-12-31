@@ -1,0 +1,4 @@
+pypdfium2
+pypdf>=5.0
+reportlab
+Pillow
